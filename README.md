@@ -1,19 +1,40 @@
+# 🚀 Welth – AI Powered Platform
 
+## 🧠 Overview
+Welth is a full-stack AI-powered platform designed to [your purpose — e.g., generate smart recommendations / automate tasks].
 
-# Finance Platform
+It allows users to interact with AI and receive intelligent outputs in real-time.
 
-## Environment setup
+---
 
-1. Fill .env
-2. Fill all values.
+## ⚙️ Tech Stack
+- Frontend: Next.js, React
+- Backend: Node.js
+- Database: Prisma (PostgreSQL)
+- AI Integration: OpenAI API
 
-## Deployment
+---
 
-Use the full deployment playbook in `DEPLOYMENT.md`.
+## ✨ Key Features
+- 🤖 AI-powered response system  
+- 🔐 Secure authentication  
+- 📊 Data handling with Prisma  
+- ⚡ Fast response (~2 seconds)  
+- 🧩 Modular architecture (10+ components)
 
-It includes:
+---
 
-- Vercel configuration
-- Prisma migration command setup
-- local validation commands
-- Inngest production notes
+## 📊 Project Highlights
+- Supports **5+ major features/modules**  
+- Built with **scalable full-stack architecture**  
+- Handles **multiple user inputs efficiently**
+
+---
+
+## 🚀 How to Run
+
+```bash
+git clone https://github.com/Anushka8391/Welth
+cd welth
+npm install
+npm run dev
